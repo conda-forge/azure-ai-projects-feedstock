@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: azure-ai-projects
-  version: "2.12.0"
+  version: "2.12.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 8ca7f40649a955ccf19d47680aa7aad7c28742fcf50a51624cb4e0028037987a
+  sha256: b763aa45385156b088913367348aef587b01b43da673f08b0926b583d036df4e
 
 build:
   number: 0
